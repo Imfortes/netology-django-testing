@@ -1,0 +1,1 @@
+# netology-django-testing
